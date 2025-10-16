@@ -2,34 +2,132 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tecnicos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+    type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulários</title>
 </head>
 <body>
-    <ul>
-        <h1>Melhores tecnicos</h1>
-        <img src="./abel-e1649413702461.webp" alt="abel">
-        <hr>
-        <li>tecnico do palmeiras</li>
-        <li>naceu em portugal</li>
-        <li>considerado um dos melhores tecnicos</li>
-        <li>persinalidade vitoriosa</li>
-        <li>conquistou duas libertadores e dois campeonatos Brasileiros</li>
-    </ul>
+    <header>
+        <h1>Formulários</h1>
+    </header
 
-    
-    
-    <hr>
-    <ol>
-        <h1>tecnico Dorival junior</h1>
-        <img src="dorival-junior-2-scaled-aspect-ratio-512-320.webp" alt="dorivaljr">
-        <hr>
-        <li>tecnico do corintians</li>
-        <li>Brasileiro</li>
-        <li>tecnico da Seleção Brasileira</li>
-        <li>conhecido por sua experiencia</li>
-        <li>carreira marcante por titulos</li>
-    </ol>
-    
+    <main>
+        <form action="">
+            <fieldset class="informacoes-pessoais">
+                <legend>Informações pessoais</legend>
+
+                <div>
+                    <label for="Nome ">nome completo:</label>
+                    <input type="" placeholder="Digite seu Nome" id="Nome" required>
+                </div>
+
+                <div>
+                    <label for="cpf">CPF:</label>
+                    <input type="number" placeholder="Digite seu CPF" id="cpf" required>
+                </div>
+
+                <div>
+                    <label for="email">E-mail</label>
+                    <input type="email" placeholder="Digite seu e-mail" id="email" required>
+                </div>
+                    <label for="Senha:">Senha:</label>
+                    <input type="email" placeholder="Digite uma Senha..." id="Senha" required maxlength="10" minlength="6">
+                <div>
+
+                </div>
+                <div>
+                    <label for="foto">Foto de perfil:</label>
+                    <input type="Neymar" id="foto" accept=".jpg,.jpeg,.png,.svg">
+                </div>
+                <div>
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento" max="2014-12-31" required>
+                </div>
+                
+            </fieldset>
+
+            <fieldset class="gostos-pessoais">
+                <legend>Gostos pessoais / tamanho da camiseta</legend>
+
+                <div>
+                    <label for="Cor">Cor preferida:</label>
+                    <input type="color" id="Cor">
+                </div>
+
+                <div>
+                    <h2>Estilos musicais preferidos:</h2>
+
+                    <div>
+                        <input type="checkbox" id="Pagode">
+                        <label for="Pagode">Pagode</label>
+                    </div>
+                    <div>                                           
+                        <input type="checkbox" id="Forró">
+                        <label for="Forró">Forró</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="funk">
+                        <label for="funk">Funk</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="sertanejo">
+                        <label for="sertanejo">Sertanejo</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="Nenhuma das opções">
+                        <label for="Nenhuma das opções">Nenhuma das opções</label>
+                
+                     </div>
+                </div>
+
+                <div>
+                    <h2>Qual é a sua preferencia</h2>
+
+                    <div>
+                        <input type="radio" id="Neymar" name="preferencia">
+                        <label for="Neymar">Neymar</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="Cristiano" name="preferencia">
+                        <label for="Cristiano">Cristiano Ronaldo </label>
+                    </div>
+                    <div>
+                        <input type="radio" id="Messi" name="preferencia">
+                        <label for="Messi">Messi</label>
+                    </div>
+                </div>
+
+                <div>
+                    
+                    <label for="tamanho">Tamanho da sua camiseta:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option disabled selected>Selecione...</option>
+                      <option value="pp">PP</option>  
+                      <option value="p">P</option> 
+                      <option value="m">M</option> 
+                      <option value="g">G</option> 
+                      <option value="gg">GG</option> 
+                      <option value="exg">EXG</option> 
+                    </select>
+                </div>
+
+                <div>
+                    <label for="resumo">Escreva uma piada  </label>
+                    <br>
+                    <textarea name="resumo" id="" cols="30" rows="10" spellcheck="true"
+                     placeholder="Digite sua piada ..."></textarea>
+                </div>
+            </fieldset>
+
+            <button>Enviar</button>
+        </form>
+    </main>
 </body>
-</html>
+</html> 
+   
+    
